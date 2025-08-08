@@ -12,8 +12,8 @@ import com.android.volley.toolbox.Volley
 import java.net.URLEncoder
 
 class LoginActivity : AppCompatActivity() {
-    private val apiKey = "c3e19f77fb224e6"
-    private val apiSecret = "a83d1df5ea3f984"
+    private val apiKey = "34e91c194bdfad7"
+    private val apiSecret = "d3de56974b1d955"
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -47,7 +47,7 @@ class LoginActivity : AppCompatActivity() {
             "UTF-8"
         )
 
-        val url = "https://cloudextel-test.frappe.cloud/api/resource/Supplier?filters=$encodedFilters&fields=$encodedFields"
+        val url = "https://cloudextel-prod.frappe.cloud/api/resource/Supplier?filters=$encodedFilters&fields=$encodedFields"
 
         val request = object : JsonObjectRequest(Request.Method.GET, url, null,
             { response ->

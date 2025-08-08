@@ -14,8 +14,8 @@ import org.json.JSONArray
 
 class PaymentFragment : Fragment() {
 
-    private val apiKey = "c3e19f77fb224e6"
-    private val apiSecret = "a83d1df5ea3f984"
+    private val apiKey = "34e91c194bdfad7"
+    private val apiSecret = "d3de56974b1d955"
 
     private var supplierName: String? = null
     private lateinit var recyclerView: RecyclerView
@@ -42,7 +42,7 @@ class PaymentFragment : Fragment() {
     }
 
     private fun fetchPayments(supplier: String) {
-        val url = "https://cloudextel-test.frappe.cloud/api/resource/Payment Entry" +
+        val url = "https://cloudextel-prod.frappe.cloud/api/resource/Payment Entry" +
                 "?fields=[\"name\",\"posting_date\",\"party\",\"paid_amount\",\"payment_type\"]" +
                 "&filters=[[\"party\",\"=\",\"$supplier\"]]&limit_page_length=10"
 

@@ -13,8 +13,8 @@ import org.json.JSONObject
 
 class SupplierIdFragment : Fragment() {
 
-    private val apiKey = "c3e19f77fb224e6"
-    private val apiSecret = "a83d1df5ea3f984"
+    private val apiKey = "34e91c194bdfad7"
+    private val apiSecret = "d3de56974b1d955"
 
     companion object {
         fun newInstance(pan: String): SupplierIdFragment {
@@ -31,7 +31,7 @@ class SupplierIdFragment : Fragment() {
         val pan = arguments?.getString("pan") ?: ""
         val supplierText = view.findViewById<TextView>(R.id.textSupplierId)
 
-        val url = "https://cloudextel-test.frappe.cloud/api/method/frappe.desk.query_report.run"
+        val url = "https://cloudextel-prod.frappe.cloud/api/method/frappe.desk.query_report.run"
         val params = JSONObject().apply {
             put("report_name", "LANDLORD")
             put("filters", JSONObject())

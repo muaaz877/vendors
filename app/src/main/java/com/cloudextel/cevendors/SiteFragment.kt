@@ -17,8 +17,8 @@ import org.json.JSONObject
 class SiteFragment : Fragment() {
 
     private lateinit var cardContainer: LinearLayout
-    private val apiKey = "c3e19f77fb224e6"
-    private val apiSecret = "a83d1df5ea3f984"
+    private val apiKey = "34e91c194bdfad7"
+    private val apiSecret = "d3de56974b1d955"
 
     override fun onCreateView(
         inflater: LayoutInflater, container: ViewGroup?,
@@ -44,7 +44,7 @@ class SiteFragment : Fragment() {
 
         val filterJson = "{\"custom_pan\":\"$pan\"}"
         val url =
-            "https://cloudextel-test.frappe.cloud/api/method/frappe.desk.query_report.run" +
+            "https://cloudextel-prod.frappe.cloud/api/method/frappe.desk.query_report.run" +
                     "?report_name=LANDLORD&filters=$filterJson"
 
         val request = object : JsonObjectRequest(Request.Method.GET, url, null,
